@@ -1,0 +1,28 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipython/
+.claude/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Data caches (regenerated from raw CSVs on first run) ---
+data/processed/
+
+# --- Large raw dataset (47 MB) — download from the Drive link, see README ---
+# The Fear & Greed CSV (89 KB) is committed for convenience; the trades CSV is not.
+data/historical_data.csv
+data/fear_greed_index.csv
+
+
+# --- Assignment brief (company document — not part of the deliverable) ---
+data/*.pdf
+
+# --- OS ---
+.DS_Store

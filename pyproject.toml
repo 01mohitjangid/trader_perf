@@ -1,0 +1,24 @@
+[project]
+name = "trader-performance-vs-sentiment"
+version = "1.0.0"
+description = "Analysis of Hyperliquid trader performance vs Bitcoin Fear & Greed sentiment"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+# Notebooks are validated by executing them top-to-bottom (the repro gate), not
+# by style-linting cell source; exclude them from ruff.
+extend-exclude = [".venv", "data", "outputs", "*.ipynb"]
+
+[tool.ruff.lint]
+# pycodestyle, pyflakes, isort, bugbear, comprehensions, pyupgrade
+select = ["E", "F", "I", "B", "C4", "UP"]
+ignore = ["E501"]  # long lines in narrative strings are fine
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

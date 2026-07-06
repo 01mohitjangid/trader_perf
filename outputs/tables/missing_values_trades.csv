@@ -1,0 +1,17 @@
+column,n_missing,pct_missing,dtype
+account,0,0.0,string
+coin,0,0.0,string
+execution_price,0,0.0,float64
+size_tokens,0,0.0,float64
+size_usd,0,0.0,float64
+side,0,0.0,string
+timestamp_ist,0,0.0,datetime64[us]
+start_position,0,0.0,float64
+direction,0,0.0,string
+closed_pnl,0,0.0,float64
+transaction_hash,0,0.0,string
+order_id,0,0.0,string
+crossed,0,0.0,string
+fee,0,0.0,float64
+trade_id,0,0.0,string
+timestamp,0,0.0,string
